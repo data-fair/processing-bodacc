@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/WiPhil/processing-bodacc#readme",
   "devDependencies": {
-    "axios": "^0.21.4",
+    "axios": "^0.36.0",
     "config": "^3.3.6",
     "mocha": "^8.2.1",
     "standard": "^16.0.3"
